@@ -1,4 +1,4 @@
 name "sslltest"
 dependency "ssll" path=".."
-dflags "-betterC" "-preview=dip25" "-preview=dip1000" "-preview=dip1008"
+dflags "-betterC" "-preview=dip1000" "-preview=dip1008"
 #subConfiguration "ssll" "check-loading-symbols-on-call"
